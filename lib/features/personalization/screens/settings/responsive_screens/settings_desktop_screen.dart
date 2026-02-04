@@ -1,0 +1,45 @@
+import 'package:flutter/material.dart';
+import 'package:yt_ecommerce_admin_panel/common/widgets/breadcrumbs/breadcrumb_with_heading.dart';
+import 'package:yt_ecommerce_admin_panel/utils/constants/sizes.dart';
+
+import '../widgets/image_meta.dart';
+import '../widgets/settings_form.dart';
+
+class SettingsDesktopScreen extends StatelessWidget {
+  const SettingsDesktopScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SingleChildScrollView(
+        padding: EdgeInsets.all(TSizes.defaultSpace),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // Breadcrumbs
+            TBreadcrumbsWithHeading(
+                heading: 'Settings', breadcrumbItems: ['Settings']),
+            SizedBox(
+              height: TSizes.spaceBtwSections,
+            ),
+
+            //Body
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // Profile Pic and Meta
+                Expanded(child: ImageAndMeta()),
+                SizedBox(
+                  height: TSizes.spaceBtwSections,
+                ),
+
+                //Form
+                Expanded(flex: 2, child: SettingsForm())
+              ],
+            )
+          ],
+        ),
+      ),
+    );
+  }
+}

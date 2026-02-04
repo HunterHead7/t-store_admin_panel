@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "531266129629",
+    "project_id": "ecommerceapp-317a4",
+    "storage_bucket": "ecommerceapp-317a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531266129629:android:4a66bcc74a959036965534",
+        "android_client_info": {
+          "package_name": "com.example.t_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531266129629-f5u171j2d65jebfvbhpobtu8rcsqdtbm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB13Ixk5fCbcwD8nZrM7pTt7XsI3bkbYgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531266129629-f5u171j2d65jebfvbhpobtu8rcsqdtbm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531266129629-v5fenvmr00l09pnss63gmc86pq9u228f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531266129629:android:31999dfa67350441965534",
+        "android_client_info": {
+          "package_name": "com.example.yt_ecommerce_admin_panel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531266129629-f5u171j2d65jebfvbhpobtu8rcsqdtbm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB13Ixk5fCbcwD8nZrM7pTt7XsI3bkbYgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531266129629-f5u171j2d65jebfvbhpobtu8rcsqdtbm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531266129629-v5fenvmr00l09pnss63gmc86pq9u228f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tStore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
